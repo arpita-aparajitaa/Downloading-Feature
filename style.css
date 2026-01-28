@@ -1,0 +1,116 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html,
+body {
+     height: 100%;
+     width: 100%;
+}
+
+body{
+    overflow: hidden;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+.card{
+    width: 500px;
+    background: linear-gradient(125deg,rgb(84, 144, 164),white);
+    
+    border-radius: 20px;
+    padding: 50px;
+}
+
+.song img{
+    height: 100px;
+    width: 100px;
+    border-radius: 5px;
+    border: 2px solid black;
+}
+
+.card p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.song{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.text{
+    padding: 10px;
+    gap: 10;
+}
+
+.text h5{
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+}
+.text span{
+    color: red;
+    font-weight: 750;
+    
+}
+.card p span{
+    font-weight: 500;
+    color: royalblue;
+}
+.outer{
+    height: 15px;
+    width: 100%;
+    background-color: rgb(184,184,184);
+    border-radius: 50px;
+}
+
+.inner{
+    height: 100%;
+    width: 0%;
+    border-radius: 50px;
+    background-color: green;
+}
+
+.bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.bottom h2{
+    font-size: 50px;
+    font-family: fantasy;
+    font-weight: 300;
+}
+
+.bottom button{
+    padding: 15px 20px;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.bottom button:active{
+    scale: 0.95;
+}
